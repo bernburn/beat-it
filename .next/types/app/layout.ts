@@ -1,4 +1,4 @@
-// File: C:\Users\admin\Desktop\hackaton\beat it\src\app\layout.tsx
+// File: C:\Users\user\schoolProjects\beat-it\src\app\layout.tsx
 import * as entry from '../../../src/app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
